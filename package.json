@@ -1,0 +1,17 @@
+{
+  "name": "next-windowshide-repro",
+  "private": true,
+  "scripts": {
+    "dev": "next dev -p 3977"
+  },
+  "dependencies": {
+    "next": "canary",
+    "react": "latest",
+    "react-dom": "latest"
+  },
+  "devDependencies": {
+    "@types/node": "26.6.11",
+    "@types/react": "19.3.3",
+    "typescript": "7.0.2"
+  }
+}
